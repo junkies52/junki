@@ -1,0 +1,6 @@
+{
+  "name": "Elena'ya Mektuplar",
+  "description": "Hakan'ın aşkı Elena'ya ulaşmak için kadim tapınaktaki rün bulmacalarını çözdüğü atmosferik izometrik bulmaca oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
